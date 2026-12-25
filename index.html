@@ -122,7 +122,7 @@ figure,#letter{color:var(--ink)}
 </section>
 <section>
   <h2>Why I love you</h2>
-  <p id="jar" class="hand">Pick a flower to open one.</p>
+  <p id="jar" class="hand"></p>
   <button id="pick">Pick a flower</button>
   <button id="burst">Make the garden bloom</button>
 </section>
@@ -266,11 +266,11 @@ $('#hide').onclick = () => {
 $('#song').onclick = () => {
   if($('#player').classList.contains('mini')){
     $('#player').classList.remove('mini');
-    $('#song').textContent = "Pause our song";
+    $('#song').textContent = "Pause song";
     return;
   }
   const open=$('#player').classList.toggle('open');
-  $('#song').textContent = open ? "Pause our song" : "🎵 Play our song";
+  $('#song').textContent = open ? "Pause song" : "🎵 Play song";
   $('#player a').hidden = !tune.hidden;
   if(!open){ deck.classList.remove('spin'); tune.pause(); $('#yt').innerHTML=""; return; }
   if(tune.hidden) return useYouTube();
